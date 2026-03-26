@@ -1,0 +1,74 @@
+{
+  "patient": {
+    "id": "P003",
+    "name": "王五",
+    "admission_date": "2024-03-10"
+  },
+  "medications": [
+    {
+      "drug_name": "培哚普利片",
+      "brand_name": "雅施达",
+      "dosage": "4mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2022-05-20",
+      "end_date": null,
+      "atc_code": "C09AA04",
+      "chronic_category": "高血压",
+      "prescrible_department": "心内科",
+      "prescriber": "孙伟"
+    },
+    {
+      "drug_name": "螺内酯片",
+      "brand_name": "安体舒通",
+      "dosage": "20mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2022-06-15",
+      "end_date": null,
+      "atc_code": "C03DA01",
+      "chronic_category": "心衰",
+      "prescrible_department": "心内科",
+      "prescriber": "孙伟"
+    },
+    {
+      "drug_name": "呋塞米片",
+      "brand_name": "速尿",
+      "dosage": "20mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2022-06-15",
+      "end_date": null,
+      "atc_code": "C03CA01",
+      "chronic_category": "心衰",
+      "prescrible_department": "心内科",
+      "prescriber": "孙伟"
+    },
+    {
+      "drug_name": "氯吡格雷片",
+      "brand_name": "波立维",
+      "dosage": "75mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2022-05-20",
+      "end_date": null,
+      "atc_code": "B01AC04",
+      "chronic_category": "冠心病",
+      "prescrible_department": "心内科",
+      "prescriber": "孙伟"
+    },
+    {
+      "drug_name": "阿司匹林肠溶片",
+      "brand_name": "拜耳",
+      "dosage": "100mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2022-05-20",
+      "end_date": null,
+      "atc_code": "B01AC06",
+      "chronic_category": "冠心病",
+      "prescrible_department": "心内科",
+      "prescriber": "孙伟"
+    }
+  ]
+}

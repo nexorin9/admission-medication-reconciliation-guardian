@@ -1,0 +1,56 @@
+{
+  "patient": {
+    "id": "P002",
+    "name": "李四",
+    "admission_date": "2024-03-05"
+  },
+  "admission_order": {
+    "department": "心内科",
+    "diagnosis": "高血压病3级、2型糖尿病",
+    "attending_physician": "赵主任"
+  },
+  "medications": [
+    {
+      "drug_name": "厄贝沙坦片",
+      "brand_name": "安博维",
+      "dosage": "150mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-05",
+      "end_date": null,
+      "atc_code": "C09CA01",
+      "chronic_category": "高血压",
+      "order_type": "长期",
+      "department": "心内科",
+      "ordered_by": "赵主任"
+    },
+    {
+      "drug_name": "瑞舒伐他汀片",
+      "brand_name": "可特",
+      "dosage": "10mg",
+      "frequency": "每晚1次",
+      "route": "口服",
+      "start_date": "2024-03-05",
+      "end_date": null,
+      "atc_code": "C10AA07",
+      "chronic_category": "高血脂",
+      "order_type": "长期",
+      "department": "心内科",
+      "ordered_by": "赵主任"
+    },
+    {
+      "drug_name": "西格列汀片",
+      "brand_name": "捷诺维",
+      "dosage": "100mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-05",
+      "end_date": null,
+      "atc_code": "A10BH01",
+      "chronic_category": "糖尿病",
+      "order_type": "长期",
+      "department": "内分泌科",
+      "ordered_by": "赵主任"
+    }
+  ]
+}

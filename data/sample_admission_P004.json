@@ -1,0 +1,84 @@
+{
+  "patient": {
+    "id": "P004",
+    "name": "赵六",
+    "admission_date": "2024-03-15"
+  },
+  "admission_order": {
+    "department": "呼吸科",
+    "diagnosis": "支气管哮喘急性发作",
+    "attending_physician": "吴主任"
+  },
+  "medications": [
+    {
+      "drug_name": "硝苯地平控释片",
+      "brand_name": "拜新同",
+      "dosage": "30mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-15",
+      "end_date": null,
+      "atc_code": "C08CA05",
+      "chronic_category": "高血压",
+      "order_type": "长期",
+      "department": "心内科",
+      "ordered_by": "吴主任"
+    },
+    {
+      "drug_name": "比索洛尔片",
+      "brand_name": "康忻",
+      "dosage": "5mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-15",
+      "end_date": null,
+      "atc_code": "C07AB07",
+      "chronic_category": "高血压",
+      "order_type": "长期",
+      "department": "心内科",
+      "ordered_by": "吴主任"
+    },
+    {
+      "drug_name": "沙美特罗替卡松粉吸入剂",
+      "brand_name": "舒利迭",
+      "dosage": "50/250μg",
+      "frequency": "每日2次",
+      "route": "吸入",
+      "start_date": "2024-03-15",
+      "end_date": null,
+      "atc_code": "R03AK06",
+      "chronic_category": "哮喘",
+      "order_type": "长期",
+      "department": "呼吸科",
+      "ordered_by": "吴主任"
+    },
+    {
+      "drug_name": "噻托溴铵粉吸入剂",
+      "brand_name": "思力华",
+      "dosage": "18μg",
+      "frequency": "每日1次",
+      "route": "吸入",
+      "start_date": "2024-03-15",
+      "end_date": null,
+      "atc_code": "R03BB04",
+      "chronic_category": "哮喘",
+      "order_type": "长期",
+      "department": "呼吸科",
+      "ordered_by": "吴主任"
+    },
+    {
+      "drug_name": "甲泼尼龙片",
+      "brand_name": "美卓乐",
+      "dosage": "8mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-15",
+      "end_date": "2024-03-21",
+      "atc_code": "H02AB04",
+      "chronic_category": "哮喘",
+      "order_type": "临时",
+      "department": "呼吸科",
+      "ordered_by": "吴主任"
+    }
+  ]
+}

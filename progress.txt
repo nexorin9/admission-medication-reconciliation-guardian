@@ -1,0 +1,26 @@
+
+## 2026-03-27 - Task: 端到端集成测试
+
+### What was done:
+- 修复 cli_entry.py 中 --format all 选项的 bug（output_formats 扩展错误）
+- 验证 JSON 报告输出：P001 患者（2个漏续方、2个新增药品、告警级别严重、评分10）
+- 验证 Markdown 报告生成：包含患者信息、告警级别、统计摘要、漏续方清单、新增药品清单
+- 验证 CSV 导出：检查表格列完整性（患者ID、药品名称、ATC编码等9列）
+- 创建 data/batch/ 目录，放入 patient_P001_P003 数据文件
+- 修复 cli/src/commands/batch.ts 中文件名分组 regex（从 /\.(outpatient|admission)\.json$/ 改为 /_(outpatient|admission)\.json$/）
+- 测试 CLI batch 命令：3个患者分析成功（patient_P001 严重10分、patient_P002 严重6分、patient_P003 警告40分）
+- 运行 pytest tests/ — 146个测试全部通过
+- ruff check src/ — All checks passed
+- mypy src/ --ignore-missing-imports — Success: no issues found in 33 source files
+
+### Testing:
+- pytest tests/ — 146 passed in 1.42s
+- ruff check src/ — All checks passed
+- mypy src/ --ignore-missing-imports — Success: no issues found
+- 端到端测试：P001 JSON/MD/CSV 格式正确
+- 端到端测试：P003（剂量变化场景）Markdown 正确显示剂量变化清单
+- Batch 测试：3个患者全部分析成功，batch_summary.json 正确生成
+
+### Notes:
+- Task 17 已完成，等待 Task 18（示例数据与 Demo 报告生成）
+- 修复了两个 bug：cli_entry.py 的 format=all 扩展、batch.ts 的 regex 分组

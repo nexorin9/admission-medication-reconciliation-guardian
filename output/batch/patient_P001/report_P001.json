@@ -1,0 +1,70 @@
+{
+  "report": {
+    "patient_id": "P001",
+    "analysis_time": "2026-03-27T06:58:40.501407",
+    "alert_level": "严重",
+    "reconciliation_score": 10,
+    "omissions": [
+      {
+        "drug_name": "氨氯地平片",
+        "atc_code": "C08CA01",
+        "chronic_category": "高血压",
+        "importance_level": "高",
+        "outpatient_dosage": "5mg",
+        "outpatient_frequency": "每日1次",
+        "reason": "入院医嘱中未开立该药品",
+        "risk_description": "【高风险】高血压核心用药，漏续可能导致病情恶化或严重并发症"
+      },
+      {
+        "drug_name": "二甲双胍片",
+        "atc_code": "A10BA02",
+        "chronic_category": "糖尿病",
+        "importance_level": "高",
+        "outpatient_dosage": "500mg",
+        "outpatient_frequency": "每日2次",
+        "reason": "入院医嘱中未开立该药品",
+        "risk_description": "【高风险】糖尿病核心用药，漏续可能导致病情恶化或严重并发症"
+      }
+    ],
+    "dosage_changes": [],
+    "additions": [
+      {
+        "drug_name": "氯吡格雷片",
+        "atc_code": "B01AC04",
+        "chronic_category": "冠心病",
+        "importance_level": "高",
+        "admission_dosage": "75mg",
+        "admission_frequency": "每日1次",
+        "reason": "入院后新增慢病用药，需确认是否为病情需要"
+      },
+      {
+        "drug_name": "低分子肝素钠注射液",
+        "atc_code": "B01AB04",
+        "chronic_category": "抗凝",
+        "importance_level": "高",
+        "admission_dosage": "6000IU",
+        "admission_frequency": "每12小时1次",
+        "reason": "入院后新增慢病用药，需确认是否为病情需要"
+      }
+    ],
+    "statistics": {
+      "total_chronic_drugs": 4,
+      "continued_drugs": 2,
+      "omitted_drugs": 2,
+      "dosage_changed_drugs": 0,
+      "added_drugs": 2
+    },
+    "high_risk_indicators": {
+      "high_risk_omissions": 2,
+      "critical_dosage_changes": 0
+    },
+    "department": "心内科",
+    "admission_date": "2024-03-01",
+    "notes": null
+  },
+  "llm_advice": null,
+  "metadata": {
+    "export_format": "json",
+    "export_version": "1.0"
+  }
+}

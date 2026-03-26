@@ -1,0 +1,146 @@
+[
+  {
+    "source": "培哚普利",
+    "target": "螺内酯",
+    "description": "ACEI与保钾利尿剂合用增加高钾血症风险",
+    "severity": "高"
+  },
+  {
+    "source": "贝那普利",
+    "target": "螺内酯",
+    "description": "ACEI与保钾利尿剂合用增加高钾血症风险",
+    "severity": "高"
+  },
+  {
+    "source": "厄贝沙坦",
+    "target": "螺内酯",
+    "description": "ARB与保钾利尿剂合用增加高钾血症风险",
+    "severity": "高"
+  },
+  {
+    "source": "替米沙坦",
+    "target": "螺内酯",
+    "description": "ARB与保钾利尿剂合用增加高钾血症风险",
+    "severity": "高"
+  },
+  {
+    "source": "二甲双胍",
+    "target": "碘对比剂",
+    "description": "使用碘对比剂前后48h应停用二甲双胍，避免乳酸酸中毒",
+    "severity": "高"
+  },
+  {
+    "source": "华法林",
+    "target": "阿司匹林",
+    "description": "抗凝药与抗血小板药合用增加出血风险",
+    "severity": "高"
+  },
+  {
+    "source": "华法林",
+    "target": "氯吡格雷",
+    "description": "抗凝药与抗血小板药合用增加出血风险",
+    "severity": "高"
+  },
+  {
+    "source": "华法林",
+    "target": "替格瑞洛",
+    "description": "抗凝药与抗血小板药合用增加出血风险",
+    "severity": "高"
+  },
+  {
+    "source": "氯吡格雷",
+    "target": "奥美拉唑",
+    "description": "奥美拉唑降低氯吡格雷抗血小板活性",
+    "severity": "中"
+  },
+  {
+    "source": "氯吡格雷",
+    "target": "埃索美拉唑",
+    "description": "埃索美拉唑降低氯吡格雷抗血小板活性",
+    "severity": "中"
+  },
+  {
+    "source": "美托洛尔",
+    "target": "维拉帕米",
+    "description": "两药合用可能引起心动过缓和心脏传导阻滞",
+    "severity": "中"
+  },
+  {
+    "source": "比索洛尔",
+    "target": "地尔硫卓",
+    "description": "两药合用可能引起心动过缓和心脏传导阻滞",
+    "severity": "中"
+  },
+  {
+    "source": "辛伐他汀",
+    "target": "胺碘酮",
+    "description": "胺碘酮显著增加辛伐他汀肌病风险",
+    "severity": "高"
+  },
+  {
+    "source": "辛伐他汀",
+    "target": "地尔硫卓",
+    "description": "地尔硫卓增加辛伐他汀血药浓度，增加肌病风险",
+    "severity": "中"
+  },
+  {
+    "source": "阿托伐他汀",
+    "target": "环孢素",
+    "description": "环孢素显著增加阿托伐他汀血药浓度",
+    "severity": "高"
+  },
+  {
+    "source": "瑞舒伐他汀",
+    "target": "环孢素",
+    "description": "环孢素显著增加瑞舒伐他汀血药浓度",
+    "severity": "高"
+  },
+  {
+    "source": "阿司匹林",
+    "target": "布洛芬",
+    "description": "布洛芬可能拮抗阿司匹林心血管保护作用",
+    "severity": "中"
+  },
+  {
+    "source": "西格列汀",
+    "target": "卡托普利",
+    "description": "DPP-4抑制剂与ACEI合用可能增加血管性水肿风险",
+    "severity": "低"
+  },
+  {
+    "source": "左甲状腺素",
+    "target": "氢氧化铝",
+    "description": "氢氧化铝降低左甲状腺素吸收",
+    "severity": "中"
+  },
+  {
+    "source": "左甲状腺素",
+    "target": "碳酸钙",
+    "description": "碳酸钙降低左甲状腺素吸收",
+    "severity": "中"
+  },
+  {
+    "source": "铁剂",
+    "target": "左甲状腺素",
+    "description": "铁剂降低左甲状腺素吸收，间隔至少4小时",
+    "severity": "中"
+  },
+  {
+    "source": "甲泼尼龙",
+    "target": "华法林",
+    "description": "糖皮质激素可能增强华法林抗凝作用",
+    "severity": "中"
+  },
+  {
+    "source": "泼尼松",
+    "target": "华法林",
+    "description": "糖皮质激素可能增强华法林抗凝作用",
+    "severity": "中"
+  },
+  {
+    "source": "低分子肝素",
+    "target": "阿司匹林",
+    "description": "抗凝药与抗血小板药合用增加出血风险",
+    "severity": "中"
+  }
+]

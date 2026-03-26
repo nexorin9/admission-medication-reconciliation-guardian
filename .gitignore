@@ -1,0 +1,41 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+
+# Data & Logs
+data/batch/
+logs/
+*.log
+*.tmp
+*.temp
+
+# Build artifacts
+*.pyc
+*.pyo
+*.so
+.Python
+.benchmarks/
+
+# Round metadata (do not publish)
+score.json
+
+# OS
+.DS_Store
+Thumbs.db

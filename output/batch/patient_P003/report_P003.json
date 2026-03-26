@@ -1,0 +1,43 @@
+{
+  "report": {
+    "patient_id": "P003",
+    "analysis_time": "2026-03-27T06:58:44.572824",
+    "alert_level": "警告",
+    "reconciliation_score": 40,
+    "omissions": [],
+    "dosage_changes": [
+      {
+        "drug_name": "培哚普利片",
+        "atc_code": "C09AA04",
+        "chronic_category": "高血压",
+        "importance_level": "高",
+        "outpatient_dosage": "4mg",
+        "admission_dosage": "2mg",
+        "change_ratio": -0.5,
+        "change_direction": "减少",
+        "reason": "剂量减少50%，需确认是否为漏续或有意减量",
+        "clinical_note": "【重要】剂量变化幅度超过50%，需密切监测疗效和不良反应"
+      }
+    ],
+    "additions": [],
+    "statistics": {
+      "total_chronic_drugs": 5,
+      "continued_drugs": 4,
+      "omitted_drugs": 0,
+      "dosage_changed_drugs": 1,
+      "added_drugs": 0
+    },
+    "high_risk_indicators": {
+      "high_risk_omissions": 0,
+      "critical_dosage_changes": 1
+    },
+    "department": "心内科",
+    "admission_date": "2024-03-10",
+    "notes": null
+  },
+  "llm_advice": null,
+  "metadata": {
+    "export_format": "json",
+    "export_version": "1.0"
+  }
+}

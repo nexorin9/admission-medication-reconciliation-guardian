@@ -1,0 +1,57 @@
+# 入院用药重整遗漏检测器 - 配置文件
+
+# 药品知识图谱数据路径
+drug_kg:
+  data_dir: "src/drug_kg/data"
+  drug_dict: "src/drug_kg/data/drug_atc_dict.json"
+  interactions: "src/drug_kg/data/drug_interactions.json"
+  alternatives: "src/drug_kg/data/drug_alternatives.json"
+
+# LLM 默认配置
+llm:
+  provider: "dashscope"  # openai / anthropic / dashscope
+  model: null  # null means use provider default
+  temperature: 0.1
+  max_tokens: 2048
+
+# 告警阈值
+alert:
+  # 严重告警阈值
+  severe:
+    high_importance_omission_count: 1  # 高重要性漏续方数量 >= 此值触发严重
+    critical_dosage_change_count: 2     # 显著剂量变化数量 >= 此值触发严重
+  # 警告告警阈值
+  warning:
+    medium_importance_omission_count: 2  # 中重要性漏续方数量 >= 此值触发警告
+    any_omission: true                  # 任何漏续方是否触发警告
+
+# 评分权重
+scoring:
+  base_score: 100
+  high_importance_omission_penalty: 30    # 高重要性漏续方扣分
+  medium_importance_omission_penalty: 15  # 中重要性漏续方扣分
+  low_importance_omission_penalty: 5      # 低重要性漏续方扣分
+  critical_dosage_change_penalty: 10      # 显著剂量变化扣分
+  minor_dosage_change_penalty: 3         # 轻微剂量变化扣分
+
+# 日志配置
+logging:
+  level: "INFO"  # DEBUG / INFO / WARNING / ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: null  # null means no file logging; set to "logs/app.log" to enable
+
+# 慢病药品重要性等级
+chronic_categories:
+  high_priority:
+    - "hypertension"   # 高血压
+    - "diabetes"       # 糖尿病
+    - "anticoagulation"  # 抗凝
+  medium_priority:
+    - "coronary_heart_disease"  # 冠心病
+    - "hyperlipidemia"          # 高血脂
+    - "chronic_kidney_disease"  # 慢性肾病
+  low_priority:
+    - "asthma"         # 哮喘
+    - "thyroid"        # 甲状腺
+    - "osteoporosis"   # 骨质疏松
+    - "anemia"         # 贫血

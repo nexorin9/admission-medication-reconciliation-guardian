@@ -1,0 +1,74 @@
+{
+  "patient": {
+    "id": "P002",
+    "name": "李四",
+    "admission_date": "2024-03-05"
+  },
+  "medications": [
+    {
+      "drug_name": "厄贝沙坦片",
+      "brand_name": "安博维",
+      "dosage": "150mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2022-08-12",
+      "end_date": null,
+      "atc_code": "C09CA01",
+      "chronic_category": "高血压",
+      "prescrible_department": "心内科",
+      "prescriber": "赵明"
+    },
+    {
+      "drug_name": "美托洛尔片",
+      "brand_name": "倍他乐克",
+      "dosage": "25mg",
+      "frequency": "每日2次",
+      "route": "口服",
+      "start_date": "2022-08-12",
+      "end_date": null,
+      "atc_code": "C07AB02",
+      "chronic_category": "高血压",
+      "prescrible_department": "心内科",
+      "prescriber": "赵明"
+    },
+    {
+      "drug_name": "瑞舒伐他汀片",
+      "brand_name": "可特",
+      "dosage": "10mg",
+      "frequency": "每晚1次",
+      "route": "口服",
+      "start_date": "2023-02-01",
+      "end_date": null,
+      "atc_code": "C10AA07",
+      "chronic_category": "高血脂",
+      "prescrible_department": "心内科",
+      "prescriber": "赵明"
+    },
+    {
+      "drug_name": "格列美脲片",
+      "brand_name": "亚莫利",
+      "dosage": "2mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2023-04-15",
+      "end_date": null,
+      "atc_code": "A10BB12",
+      "chronic_category": "糖尿病",
+      "prescrible_department": "内分泌科",
+      "prescriber": "陈晓"
+    },
+    {
+      "drug_name": "西格列汀片",
+      "brand_name": "捷诺维",
+      "dosage": "100mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2023-04-15",
+      "end_date": null,
+      "atc_code": "A10BH01",
+      "chronic_category": "糖尿病",
+      "prescrible_department": "内分泌科",
+      "prescriber": "陈晓"
+    }
+  ]
+}

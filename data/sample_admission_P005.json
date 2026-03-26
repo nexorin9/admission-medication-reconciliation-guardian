@@ -1,0 +1,70 @@
+{
+  "patient": {
+    "id": "P005",
+    "name": "孙七",
+    "admission_date": "2024-03-20"
+  },
+  "admission_order": {
+    "department": "内分泌科",
+    "diagnosis": "2型糖尿病、糖尿病酮症酸中毒",
+    "attending_physician": "郑主任"
+  },
+  "medications": [
+    {
+      "drug_name": "甲泼尼龙片",
+      "brand_name": "美卓乐",
+      "dosage": "12mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-20",
+      "end_date": null,
+      "atc_code": "H02AB04",
+      "chronic_category": "糖尿病",
+      "order_type": "长期",
+      "department": "内分泌科",
+      "ordered_by": "郑主任"
+    },
+    {
+      "drug_name": "辛伐他汀片",
+      "brand_name": "舒降之",
+      "dosage": "20mg",
+      "frequency": "每晚1次",
+      "route": "口服",
+      "start_date": "2024-03-20",
+      "end_date": null,
+      "atc_code": "C10AA02",
+      "chronic_category": "高血脂",
+      "order_type": "长期",
+      "department": "内分泌科",
+      "ordered_by": "郑主任"
+    },
+    {
+      "drug_name": "华法林片",
+      "brand_name": "可密定",
+      "dosage": "2.5mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-20",
+      "end_date": null,
+      "atc_code": "B01AA03",
+      "chronic_category": "抗凝",
+      "order_type": "长期",
+      "department": "心内科",
+      "ordered_by": "郑主任"
+    },
+    {
+      "drug_name": "胰岛素注射液",
+      "brand_name": "诺和灵R",
+      "dosage": "12IU",
+      "frequency": "每日3次",
+      "route": "皮下注射",
+      "start_date": "2024-03-20",
+      "end_date": null,
+      "atc_code": "A10AB01",
+      "chronic_category": "糖尿病",
+      "order_type": "长期",
+      "department": "内分泌科",
+      "ordered_by": "郑主任"
+    }
+  ]
+}

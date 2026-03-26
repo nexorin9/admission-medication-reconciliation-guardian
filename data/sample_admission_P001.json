@@ -1,0 +1,70 @@
+{
+  "patient": {
+    "id": "P001",
+    "name": "张三",
+    "admission_date": "2024-03-01"
+  },
+  "admission_order": {
+    "department": "心内科",
+    "diagnosis": "冠心病、急性心肌梗死",
+    "attending_physician": "李主任"
+  },
+  "medications": [
+    {
+      "drug_name": "阿司匹林肠溶片",
+      "brand_name": "拜耳",
+      "dosage": "100mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-01",
+      "end_date": null,
+      "atc_code": "B01AC06",
+      "chronic_category": "冠心病",
+      "order_type": "长期",
+      "department": "心内科",
+      "ordered_by": "李主任"
+    },
+    {
+      "drug_name": "氯吡格雷片",
+      "brand_name": "波立维",
+      "dosage": "75mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-01",
+      "end_date": null,
+      "atc_code": "B01AC04",
+      "chronic_category": "冠心病",
+      "order_type": "长期",
+      "department": "心内科",
+      "ordered_by": "李主任"
+    },
+    {
+      "drug_name": "低分子肝素钠注射液",
+      "brand_name": "克赛",
+      "dosage": "6000IU",
+      "frequency": "每12小时1次",
+      "route": "皮下注射",
+      "start_date": "2024-03-01",
+      "end_date": null,
+      "atc_code": "B01AB04",
+      "chronic_category": "抗凝",
+      "order_type": "长期",
+      "department": "心内科",
+      "ordered_by": "李主任"
+    },
+    {
+      "drug_name": "阿托伐他汀片",
+      "brand_name": "立普妥",
+      "dosage": "20mg",
+      "frequency": "每晚1次",
+      "route": "口服",
+      "start_date": "2024-03-01",
+      "end_date": null,
+      "atc_code": "C10AA01",
+      "chronic_category": "高血脂",
+      "order_type": "长期",
+      "department": "心内科",
+      "ordered_by": "李主任"
+    }
+  ]
+}

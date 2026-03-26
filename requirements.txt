@@ -1,0 +1,20 @@
+# Core
+pandas>=2.0.0
+networkx>=3.1
+
+# LLM SDKs (at least one required for LLM suggestions)
+openai>=1.0.0
+anthropic>=0.18.0
+dashscope>=1.10.0
+
+# CLI / Config
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Lint / Type check
+ruff>=0.1.0
+mypy>=1.7.0

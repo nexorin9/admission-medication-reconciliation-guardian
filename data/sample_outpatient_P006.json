@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "id": "P006",
+    "name": "王五",
+    "admission_date": "2024-03-10"
+  },
+  "medications": [
+    {
+      "drug_name": "沙美特罗替卡松粉吸入剂",
+      "brand_name": "舒利迭",
+      "dosage": "50/250μg",
+      "frequency": "每日2次",
+      "route": "吸入",
+      "start_date": "2023-01-01",
+      "end_date": null,
+      "atc_code": "R03AK06",
+      "chronic_category": "哮喘",
+      "prescrible_department": "呼吸内科",
+      "prescriber": "刘芳"
+    },
+    {
+      "drug_name": "噻托溴铵粉吸入剂",
+      "brand_name": "思力华",
+      "dosage": "18μg",
+      "frequency": "每日1次",
+      "route": "吸入",
+      "start_date": "2023-01-01",
+      "end_date": null,
+      "atc_code": "R03BB04",
+      "chronic_category": "哮喘",
+      "prescrible_department": "呼吸内科",
+      "prescriber": "刘芳"
+    },
+    {
+      "drug_name": "孟鲁司特钠片",
+      "brand_name": "顺尔宁",
+      "dosage": "10mg",
+      "frequency": "每晚1次",
+      "route": "口服",
+      "start_date": "2023-06-01",
+      "end_date": null,
+      "atc_code": "R03BC03",
+      "chronic_category": "哮喘",
+      "prescrible_department": "呼吸内科",
+      "prescriber": "刘芳"
+    },
+    {
+      "drug_name": "左甲状腺素钠片",
+      "brand_name": "优甲乐",
+      "dosage": "50μg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2022-01-01",
+      "end_date": null,
+      "atc_code": "H03AA01",
+      "chronic_category": "甲状腺",
+      "prescrible_department": "内分泌科",
+      "prescriber": "陈晓"
+    }
+  ]
+}

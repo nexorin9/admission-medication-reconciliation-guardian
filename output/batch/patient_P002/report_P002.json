@@ -1,0 +1,51 @@
+{
+  "report": {
+    "patient_id": "P002",
+    "analysis_time": "2026-03-27T06:58:42.534727",
+    "alert_level": "严重",
+    "reconciliation_score": 6,
+    "omissions": [
+      {
+        "drug_name": "美托洛尔片",
+        "atc_code": "C07AB02",
+        "chronic_category": "高血压",
+        "importance_level": "高",
+        "outpatient_dosage": "25mg",
+        "outpatient_frequency": "每日2次",
+        "reason": "入院医嘱中未开立该药品",
+        "risk_description": "【高风险】高血压核心用药，漏续可能导致病情恶化或严重并发症"
+      },
+      {
+        "drug_name": "格列美脲片",
+        "atc_code": "A10BB12",
+        "chronic_category": "糖尿病",
+        "importance_level": "高",
+        "outpatient_dosage": "2mg",
+        "outpatient_frequency": "每日1次",
+        "reason": "入院医嘱中未开立该药品",
+        "risk_description": "【高风险】糖尿病核心用药，漏续可能导致病情恶化或严重并发症"
+      }
+    ],
+    "dosage_changes": [],
+    "additions": [],
+    "statistics": {
+      "total_chronic_drugs": 5,
+      "continued_drugs": 3,
+      "omitted_drugs": 2,
+      "dosage_changed_drugs": 0,
+      "added_drugs": 0
+    },
+    "high_risk_indicators": {
+      "high_risk_omissions": 2,
+      "critical_dosage_changes": 0
+    },
+    "department": "心内科",
+    "admission_date": "2024-03-05",
+    "notes": null
+  },
+  "llm_advice": null,
+  "metadata": {
+    "export_format": "json",
+    "export_version": "1.0"
+  }
+}

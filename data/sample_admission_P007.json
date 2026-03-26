@@ -1,0 +1,56 @@
+{
+  "patient": {
+    "id": "P007",
+    "name": "赵六",
+    "admission_date": "2024-03-15"
+  },
+  "admission_order": {
+    "department": "肾内科",
+    "diagnosis": "慢性肾脏病4期、肾性贫血、高血压病2级",
+    "attending_physician": "周主任"
+  },
+  "medications": [
+    {
+      "drug_name": "重组人红细胞生成素注射液",
+      "brand_name": "益比奥",
+      "dosage": "10000IU",
+      "frequency": "每周1次",
+      "route": "皮下注射",
+      "start_date": "2024-03-15",
+      "end_date": null,
+      "atc_code": "B03XA01",
+      "chronic_category": "慢性肾病",
+      "order_type": "长期",
+      "department": "肾内科",
+      "ordered_by": "周主任"
+    },
+    {
+      "drug_name": "硝苯地平控释片",
+      "brand_name": "拜新同",
+      "dosage": "30mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2024-03-15",
+      "end_date": null,
+      "atc_code": "C08CA05",
+      "chronic_category": "高血压",
+      "order_type": "长期",
+      "department": "肾内科",
+      "ordered_by": "周主任"
+    },
+    {
+      "drug_name": "醋酸钙片",
+      "brand_name": "醋酸钙",
+      "dosage": "600mg",
+      "frequency": "每日2次",
+      "route": "口服",
+      "start_date": "2024-03-15",
+      "end_date": null,
+      "atc_code": "A12AA12",
+      "chronic_category": "慢性肾病",
+      "order_type": "长期",
+      "department": "肾内科",
+      "ordered_by": "周主任"
+    }
+  ]
+}

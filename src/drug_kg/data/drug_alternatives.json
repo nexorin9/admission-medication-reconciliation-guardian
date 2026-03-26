@@ -1,0 +1,147 @@
+[
+  {
+    "source": "氨氯地平",
+    "target": "硝苯地平",
+    "description": "同类CCB降压药，可替代"
+  },
+  {
+    "source": "氨氯地平",
+    "target": "非洛地平",
+    "description": "同类CCB降压药，可替代"
+  },
+  {
+    "source": "培哚普利",
+    "target": "贝那普利",
+    "description": "同类ACEI降压药，可替代"
+  },
+  {
+    "source": "培哚普利",
+    "target": "雷米普利",
+    "description": "同类ACEI降压药，可替代"
+  },
+  {
+    "source": "厄贝沙坦",
+    "target": "替米沙坦",
+    "description": "同类ARB降压药，可替代"
+  },
+  {
+    "source": "厄贝沙坦",
+    "target": "缬沙坦",
+    "description": "同类ARB降压药，可替代"
+  },
+  {
+    "source": "美托洛尔",
+    "target": "比索洛尔",
+    "description": "同类β受体阻滞剂，可替代"
+  },
+  {
+    "source": "美托洛尔",
+    "target": "阿替洛尔",
+    "description": "同类β受体阻滞剂，可替代"
+  },
+  {
+    "source": "螺内酯",
+    "target": "依普利酮",
+    "description": "同类保钾利尿剂，可替代（依普利酮对雄激素受体影响更小）"
+  },
+  {
+    "source": "呋塞米",
+    "target": "托拉塞米",
+    "description": "同类袢利尿剂，可替代（托拉塞米作用更强）"
+  },
+  {
+    "source": "二甲双胍",
+    "target": "阿卡波糖",
+    "description": "不同机制降糖药，可替代（阿卡波糖抑制碳水化合物吸收）"
+  },
+  {
+    "source": "二甲双胍",
+    "target": "西格列汀",
+    "description": "不同机制降糖药，可替代（DPP-4抑制剂）"
+  },
+  {
+    "source": "格列美脲",
+    "target": "格列齐特",
+    "description": "同类磺脲类降糖药，可替代"
+  },
+  {
+    "source": "格列美脲",
+    "target": "格列吡嗪",
+    "description": "同类磺脲类降糖药，可替代"
+  },
+  {
+    "source": "阿卡波糖",
+    "target": "伏格列波糖",
+    "description": "同类α-糖苷酶抑制剂，可替代"
+  },
+  {
+    "source": "西格列汀",
+    "target": "利格列汀",
+    "description": "同类DPP-4抑制剂，可替代"
+  },
+  {
+    "source": "阿托伐他汀",
+    "target": "瑞舒伐他汀",
+    "description": "同类他汀类降脂药，可替代（瑞舒伐他汀更强）"
+  },
+  {
+    "source": "阿托伐他汀",
+    "target": "辛伐他汀",
+    "description": "同类他汀类降脂药，可替代"
+  },
+  {
+    "source": "瑞舒伐他汀",
+    "target": "阿托伐他汀",
+    "description": "同类他汀类降脂药，可替代"
+  },
+  {
+    "source": "依折麦布",
+    "target": "阿托伐他汀",
+    "description": "联合用药或替代（依折麦布抑制胆固醇吸收）"
+  },
+  {
+    "source": "氯吡格雷",
+    "target": "替格瑞洛",
+    "description": "同类抗血小板药，可替代（替格瑞洛作用更快）"
+  },
+  {
+    "source": "阿司匹林",
+    "target": "氯吡格雷",
+    "description": "同类抗血小板药，可替代（阿司匹林用于一级预防）"
+  },
+  {
+    "source": "沙美特罗",
+    "target": "福莫特罗",
+    "description": "同类LABA支气管扩张剂，可替代"
+  },
+  {
+    "source": "布地奈德",
+    "target": "氟替卡松",
+    "description": "同类ICS吸入糖皮质激素，可替代"
+  },
+  {
+    "source": "噻托溴铵",
+    "target": "异丙托溴铵",
+    "description": "同类LAMA支气管扩张剂，可替代"
+  },
+  {
+    "source": "甲泼尼龙",
+    "target": "泼尼松",
+    "description": "同类糖皮质激素，可替代（甲泼尼龙抗炎作用更强）"
+  },
+  {
+    "source": "左甲状腺素",
+    "target": "甲状腺片",
+    "description": "同类甲状腺激素，可替代"
+  },
+  {
+    "source": "碳酸钙",
+    "target": "醋酸钙",
+    "description": "同类钙剂，可替代（醋酸钙更适合碳酸钙不耐受者）"
+  },
+  {
+    "source": "铁剂",
+    "target": "右旋糖酐铁",
+    "description": "同类铁剂，可替代（注射铁剂用于口服不耐受）"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "patientId": "patient_P001",
+    "success": true,
+    "outputPath": "output\\batch\\patient_P001",
+    "alertLevel": "严重",
+    "score": 10
+  },
+  {
+    "patientId": "patient_P002",
+    "success": true,
+    "outputPath": "output\\batch\\patient_P002",
+    "alertLevel": "严重",
+    "score": 6
+  },
+  {
+    "patientId": "patient_P003",
+    "success": true,
+    "outputPath": "output\\batch\\patient_P003",
+    "alertLevel": "警告",
+    "score": 40
+  }
+]

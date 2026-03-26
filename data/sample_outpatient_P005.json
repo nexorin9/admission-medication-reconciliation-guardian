@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "id": "P005",
+    "name": "孙七",
+    "admission_date": "2024-03-20"
+  },
+  "medications": [
+    {
+      "drug_name": "格列齐特缓释片",
+      "brand_name": "达美康",
+      "dosage": "80mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2023-07-20",
+      "end_date": null,
+      "atc_code": "A10BB09",
+      "chronic_category": "糖尿病",
+      "prescrible_department": "内分泌科",
+      "prescriber": "郑海"
+    },
+    {
+      "drug_name": "阿卡波糖片",
+      "brand_name": "拜糖平",
+      "dosage": "50mg",
+      "frequency": "每日3次",
+      "route": "口服",
+      "start_date": "2023-07-20",
+      "end_date": null,
+      "atc_code": "A10BF01",
+      "chronic_category": "糖尿病",
+      "prescrible_department": "内分泌科",
+      "prescriber": "郑海"
+    },
+    {
+      "drug_name": "辛伐他汀片",
+      "brand_name": "舒降之",
+      "dosage": "20mg",
+      "frequency": "每晚1次",
+      "route": "口服",
+      "start_date": "2023-09-01",
+      "end_date": null,
+      "atc_code": "C10AA02",
+      "chronic_category": "高血脂",
+      "prescrible_department": "内分泌科",
+      "prescriber": "郑海"
+    },
+    {
+      "drug_name": "华法林片",
+      "brand_name": "可密定",
+      "dosage": "2.5mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "start_date": "2023-10-15",
+      "end_date": null,
+      "atc_code": "B01AA03",
+      "chronic_category": "抗凝",
+      "prescrible_department": "心内科",
+      "prescriber": "林志刚"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "admission-medication-reconciliation-guardian",
+  "version": "1.0.0",
+  "description": "入院用药重整遗漏检测器 - 自动比对患者门诊/既往用药与入院医嘱，检测慢病药物漏续方风险",
+  "main": "cli/dist/index.js",
+  "bin": {
+    "med-reconcile": "cli/dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p cli/tsconfig.json",
+    "start": "node cli/dist/index.js",
+    "analyze": "python -m src.cli_entry",
+    "batch": "node cli/dist/index.js batch",
+    "report": "node cli/dist/index.js report",
+    "lint": "ruff check src/",
+    "typecheck": "mypy src/",
+    "test": "pytest tests/"
+  },
+  "keywords": [
+    "medication",
+    "reconciliation",
+    "hospital",
+    "drug",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.3.1"
+  }
+}
